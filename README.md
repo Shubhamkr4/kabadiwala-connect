@@ -250,4 +250,4 @@ By organizing transactions, payment records, and business insights in one place,
 - Took the lead in the website development, handling the majority of the core implementation and bringing the platform's key functionalities to life.
 - Designed and developed the website's overall structure, user interface, and navigation to ensure a seamless and accessible user experience.
 - Worked on implementing the platform's major features and functionalities, translating the team's ideas and research into a working digital prototype.
-- Contributed to the overall development process through problem-solving, feature refinement, and integration of the proposed solution into a functional platform.
+- Contributed to the overall development process through problem-solving, feature refinement, and integration of the proposed solution into a functional platform.?
